@@ -4,6 +4,29 @@ A keyboard-driven terminal workspace for Linux, Windows, FreeBSD and NetBSD. Org
 
 ## Installation
 
+### Arch Linux
+
+CPT has its own pacman repository, so it installs and updates like any other package. Once:
+
+```sh
+# Trust the key CPT's packages are signed with. Check that the fingerprint
+# pacman-key prints matches the one in the second command.
+curl -fsSL https://github.com/AleksaRistic216/cross-platform-terminal/releases/download/arch/cpt.pub \
+  | sudo pacman-key --add -
+sudo pacman-key --lsign-key 097948F7F7065532449F78B8040DD05F08AF8813
+
+# Add the repository to the end of /etc/pacman.conf
+printf '\n[cpt]\nServer = https://github.com/AleksaRistic216/cross-platform-terminal/releases/download/arch\n' \
+  | sudo tee -a /etc/pacman.conf
+
+sudo pacman -Sy cpt-bin
+```
+
+This puts `cpt` in `/usr/bin` with a desktop entry and icon. From then on `sudo pacman -Syu` keeps it
+up to date with the rest of your system. The repository follows the stable channel only.
+
+The tar.gz and AppImage below work on Arch too.
+
 ### Linux
 
 1. Download the latest `cpt-<version>-linux-x86_64.tar.gz` (or `.AppImage`) from the [Releases](../../releases) page.
@@ -77,6 +100,10 @@ Open **CPT logo → About** and click **Check for Update**. If a newer version i
 
 No manual download or installer needed. The update runs in the background and does not interrupt your session.
 
+An install from the pacman repository (`cpt-bin`) is pacman's to update, not the app's: the About
+window still tells you a new version is out, but points you at `sudo pacman -Syu` instead of
+offering to install it.
+
 ### Unstable builds
 
 Under **CPT logo → About** you can tick **Offer unstable pre-release builds** to be offered pre-release versions as they are cut, ahead of the stable release. They carry the newest features and the newest bugs, so expect rough edges — an update offer says plainly when it is an unstable build, before you install it.
@@ -96,10 +123,15 @@ To uninstall without opening the app, run `uninstall.sh` from the AppImage bundl
 ./uninstall.sh --keep-config   # keep settings and stay signed in
 ```
 
+On Arch, remove the package with `sudo pacman -R cpt-bin` (and the `[cpt]` section from
+`/etc/pacman.conf`). The in-app uninstaller only
+removes your settings there, and says so.
+
 Or remove the files by hand:
 
 | Platform | Installed files | Configuration |
 |----------|-----------------|---------------|
+| Arch Linux (`cpt-bin`) | `/usr/bin/cpt`, `/usr/share/applications/cpt.desktop`, `/usr/share/icons/hicolor/256x256/apps/cpt.png` (all pacman's: `pacman -R cpt-bin`) | `~/.config/cpt/` |
 | Linux | `~/.local/bin/cpt`, `~/.local/share/applications/cpt.desktop`, `~/.local/share/icons/hicolor/256x256/apps/cpt.png` | `~/.config/cpt/` |
 | FreeBSD, NetBSD | `~/.local/bin/cpt` (plus the desktop entry and icon, if `install.sh` put them there) | `~/.config/cpt/` |
 | Windows | `%LOCALAPPDATA%\CPT\`, Start Menu shortcut `Cross Platform Terminal.lnk` | `%APPDATA%\cpt\` |
