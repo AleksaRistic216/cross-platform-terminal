@@ -85,7 +85,7 @@ To resize a panel: `Ctrl+Shift+Alt+` + `[ ] ; '`.
 
 ## Workflows
 
-A Workflow is a named sequence of steps that can inject text or run a script into the focused terminal. Open the Workflow panel from the **Workflows** menu, define steps (Prepend text, Append text, Script, etc.), and trigger the workflow to have it type into your terminal automatically. This is useful for repetitive command sequences or environment setup.
+A Workflow is a named sequence of steps that can inject text or run a script into the focused terminal. Workflows are off by default: turn them on with **Settings → Terminal → Settings → Workflows**. Then open the panel with the **Workflows** button above the terminal, define steps (Prepend text, Append text, Script, etc.), and trigger the workflow to have it type into your terminal automatically. This is useful for repetitive command sequences or environment setup.
 
 ---
 

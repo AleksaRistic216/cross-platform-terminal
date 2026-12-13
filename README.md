@@ -19,11 +19,14 @@ sudo pacman-key --lsign-key 097948F7F7065532449F78B8040DD05F08AF8813
 printf '\n[cpt]\nServer = https://github.com/AleksaRistic216/cross-platform-terminal/releases/download/arch\n' \
   | sudo tee -a /etc/pacman.conf
 
-sudo pacman -Sy cpt-bin
+# Install it: -Syu, not -Sy, since a sync without the upgrade is a partial upgrade
+sudo pacman -Syu cpt-bin    # or: yay -Syu cpt-bin / paru -Syu cpt-bin
 ```
 
-This puts `cpt` in `/usr/bin` with a desktop entry and icon. From then on `sudo pacman -Syu` keeps it
-up to date with the rest of your system. The repository follows the stable channel only.
+This puts `cpt` in `/usr/bin` with a desktop entry and icon. From then on `sudo pacman -Syu` (or yay,
+paru) keeps it up to date with the rest of your system. `cpt-bin` comes from this repository, not the
+AUR; yay and paru install it from here like any repository package. The repository follows the
+stable channel only.
 
 The tar.gz and AppImage below work on Arch too.
 
@@ -83,7 +86,7 @@ or `pkgin install curl`.
 - **Views** — tabbed workspaces, each with an independent docking layout
 - **Terminals** — full PTY terminals with tabs, splits, and zoom
 - **File Browser** — lightweight panel for navigating the filesystem
-- **Workflows** — named sequences of steps (prepend text, run scripts) that inject into a terminal
+- **Workflows** — named sequences of steps (prepend text, run scripts) that inject into a terminal (off by default; turn on in Settings)
 - **Keyboard shortcuts** — fully rebindable; all defaults listed in [docs/keyboard-shortcuts.md](docs/keyboard-shortcuts.md)
 
 ## Documentation
