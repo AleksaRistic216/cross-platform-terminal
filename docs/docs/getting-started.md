@@ -45,9 +45,6 @@ widget lands:
 - **Smart** — keep the arrangement the view has and only even out the pane sizes
   within it.
 
-The explicit splits below (**Ctrl+Shift+G** / **Ctrl+Shift+F**) always go where
-you asked, whichever mode is set.
-
 Pinning a panel's size and position is obsolete: the thumbtack button is gone,
 and every panel takes part in the automatic re-layouts.
 
@@ -60,12 +57,10 @@ A terminal widget supports multiple tabs. With a terminal focused:
 | What you want | How |
 |---------------|-----|
 | New tab in this panel | `Ctrl+Shift+T` |
-| Split — new panel below | `Ctrl+Shift+G` |
-| Split — new panel to the right | `Ctrl+Shift+F` |
+| Find in the scrollback | `Ctrl+Shift+F4` |
+| Fullscreen | `Ctrl+Shift+F` |
 | Close current tab | `Ctrl+Shift+W` |
 | Zoom in / out | `Ctrl+Shift+=` / `Ctrl+Shift+-` |
-
-Splits (**G** and **F**) open a new terminal widget docked adjacent to the current one and inherit the current working directory of the focused terminal.
 
 ---
 

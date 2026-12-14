@@ -4,12 +4,29 @@ All shortcuts are rebindable. To customize them, open **CPT logo â†’ Settings â†
 
 ---
 
+## Command Palette
+
+| Action | Default |
+|--------|---------|
+| Open or close the command palette | `Ctrl+Q` |
+
+Type part of an action's name, or of a view's or panel's, and press **Enter**. Arrow keys
+move through the list, **Esc** closes it.
+
+`Ctrl+Q` no longer reaches the shell, where it resumes output paused with `Ctrl+S`. If you
+need it there, give the command palette another key.
+
+---
+
 ## Views
 
 | Action | Default |
 |--------|---------|
 | New View | `Alt+T` |
 | Rename Active View | `Alt+R` |
+| Close Active View | *none* |
+| Next View / Previous View | `Alt+End` / `Alt+Home` |
+| Go to View 1 to 9 | `Alt+1` to `Alt+9` |
 | Redistribute Layout | `Ctrl+Shift+Alt+L` |
 
 **Redistribute Layout** equalizes all dock node sizes in the active view, useful after docking many panels unevenly.
@@ -34,6 +51,7 @@ Move keyboard focus between widgets without using the mouse.
 | Action | Default |
 |--------|---------|
 | Close Focused Widget | `Ctrl+Shift+W` |
+| Toggle Fullscreen | `Ctrl+Shift+F` |
 | Pin/Unpin Widget *(obsolete)* | `Ctrl+Shift+Alt+P` |
 | Move Widget Left | `Ctrl+Shift+Alt+Home` |
 | Move Widget Right | `Ctrl+Shift+Alt+End` |
@@ -55,16 +73,17 @@ in an earlier version now follows the automatic re-layouts like any other.
 | Action | Default |
 |--------|---------|
 | New Tab | `Ctrl+Shift+T` |
-| New Terminal Below | `Ctrl+Shift+G` |
-| New Terminal to the Right | `Ctrl+Shift+F` |
+| Find in Scrollback | `Ctrl+Shift+F4` |
+| Select Tab 1 to 9 | `Ctrl+1` to `Ctrl+9` |
 | Close Tab | `Ctrl+Shift+W` |
 | Zoom In | `Ctrl+Shift+=` |
 | Zoom Out | `Ctrl+Shift+-` |
 | Copy Selection | `Ctrl+Shift+C` |
 | Paste | `Ctrl+Shift+V` |
+| Toggle Workflows Panel | `Ctrl+Shift+1` |
 
 **New Tab** splits within the same terminal widget (a tab bar appears at the bottom of the panel).  
-**New Terminal Below / Right** spawns a new terminal widget docked below or to the right of the current one. Both inherit the current working directory.
+The new tab inherits the current working directory.
 
 ### Close dialog (while "... is still running in this terminal" is up)
 
