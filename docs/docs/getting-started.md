@@ -2,7 +2,7 @@
 
 ## First Launch
 
-The first time you open Cross Platform Terminal, a short setup asks how it should look: theme, size, pane style, how the focused terminal stands out, and the tab bar. Every choice applies as you make it. **Skip** leaves the rest at their defaults, and **Settings → Appearance → Run Setup...** brings it back at any time.
+The first time you open Cross Platform Terminal, a short setup asks how it should look: theme, size, pane style, how the focused terminal stands out, animation speed, and the tab bar. Every choice applies as you make it. **Skip** leaves the rest at their defaults, and **Settings → Appearance → Run Setup...** brings it back at any time.
 
 When Cross Platform Terminal opens, you'll see a single view (tab) named **View 1** with one terminal panel already open. The terminal starts in your home directory.
 

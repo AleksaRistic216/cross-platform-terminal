@@ -24,7 +24,7 @@ need it there, give the command palette another key.
 |--------|---------|
 | New View | `Alt+T` |
 | Rename Active View | `Alt+R` |
-| Close Active View | *none* |
+| Close Active View | `Alt+W` |
 | Next View / Previous View | `Alt+End` / `Alt+Home` |
 | Go to View 1 to 9 | `Alt+1` to `Alt+9` |
 | Redistribute Layout | `Ctrl+Shift+Alt+L` |
